@@ -1,0 +1,357 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+    --text-color-200: #999999;
+    --text-color-main: #fefefe;
+
+    --background-color: #000000;
+    --background-darkbuttom-main: #1f1f1f;
+    --background-darkbuttom-hover: #333333;
+    --background-lightbuttom-main: #ffffff;
+    --background-lightbuttom-hover: #cccccc;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    background-color: var(--background-color);
+   /*  margin: auto; */
+}
+
+.full_head{
+    background-color: var(--background-color);
+    min-height: 64px;
+
+}
+
+.full_head-content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    min-height: 64px;
+}
+
+.main_nav{
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+}
+
+.bussines_openailogo{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 18px;
+    align-items: center;
+}
+
+.bussines_openailogo a{
+    color: var(--text-color-main);
+    text-decoration: none;
+}
+
+.solutions_nav{
+    display: flex;
+    align-items: center;
+}
+
+.solutions_nav-btnslist{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+
+.solutions_nav-btnslist li{
+    font-size: 13px;
+}
+
+.btns{
+    height: 100%;
+    border: none;
+    background-color: var(--background-color);
+    color: var(--background-lightbuttom-main);
+    text-decoration: none;
+}
+.btns-span{
+    padding: 0 16px;
+}
+
+.search_browser{
+    display: flex;
+    align-items: center;
+}
+
+.search_browser button{
+   border: none;
+   background-color: var(--background-color);
+   color: var(--text-color-200)
+}
+
+.suggestions{
+    display: flex;
+    align-items: center;
+    height: 36px;
+    gap: 8px;
+}
+
+.sugg_character{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    min-height: 100%;
+    font-weight: 500;
+    padding: 0 20px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.sugg_btn{
+    background-color: var(--background-darkbuttom-main);
+    color: var(--text-color-main);
+    border: none;
+    gap: 4px;
+}
+
+.sugg_anch_white{
+    background-color: var(--background-lightbuttom-main);
+    color: var(--background-color);
+    text-decoration: none;
+}
+
+.sugg_anch_dark{
+    background-color: var(--background-darkbuttom-main);
+    color: var(--text-color-main);
+    text-decoration: none;
+}
+
+
+.hero_content{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    padding: 0 32px;
+    background-color: var(--background-color);
+    color: var(--text-color-main);
+}
+
+.hero_data{
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+}
+
+.hero_data-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;    
+}
+
+.h1_introduction{
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.h1_properties h1{
+    font-size: 64px;
+    font-weight: 500;
+    
+}
+
+.h1_complement{
+    margin: 24px 0px 0px;
+}
+
+.h1_complement p{
+    font-size: 16px;
+    line-height: 1.7
+}
+
+.hero_data-content-btns{
+    display: flex;
+    flex-direction: row;
+    margin: 32px 0 0;
+    gap: 20px;
+    height: 40px;
+}
+
+.hero_image{
+    width: 50%;
+}
+
+.hero_image img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.section_cards{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--background-color);
+     color: var(--text-color-main);
+}
+
+.section_header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 32px;
+}
+
+.section_header-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.section_header-title{
+
+}
+.section_header-title h2{
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.section_header-complement{
+    padding: 24px 0 0;
+}
+
+.section_header-complement p{
+    font-size: 16px;
+    white-space: pre-line;
+    line-height: 1.8;
+}
+
+.section_content{
+    display: flex;
+    justify-content: center;
+}
+
+.info_container{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    padding: 0 32px;
+}
+
+.cards_container{
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    background-color: var(--background-darkbuttom-main);
+    gap: 20px;
+    border-radius: 5px;
+}
+
+.cards_container-image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.cards_container-info{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 0 12px 12px;
+}
+
+.cards_container-info-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cards_container-info-title h3{
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.cards_paragraph{
+    font-size: 14px;
+    margin: 0 0 16px;
+    white-space: nowrap;
+}
+
+.solutions_list{
+    padding: 0 0 0 16px;
+    margin: 16px 0;
+}
+
+.solutions_list li{
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.cards_container-btn{
+    height: 40px;
+}
+
+.cards_container-btn a{
+    display: flex;
+    justify-content: center;
+}
+
+.footer_container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: var(--background-color);
+    padding: 80px 32px 24px;
+}
+
+.footer_social-media{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.footer_social-media a{
+    color: var(--text-color-main);
+}
+
+.footer_legal{
+    display: flex;
+    align-items: center;
+    color: var(--text-color-main);
+    font-size: 14px;
+    gap: 10px;
+}
+
+.footer_legal button{
+    border: none;
+    background-color: var(--background-color);
+    color: var(--text-color-mains);
+    text-decoration: 1px underline gray;
+}
+
+.footer_language{
+    height: 40px;
+}
+
+.language{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.selector{
+    display: flex;
+    gap: 8px;
+}
+
+.region_lang{
+    color: gray;
+}
