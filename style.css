@@ -3,13 +3,16 @@
 
 /* VARIABLES */
 :root{
-    --text-color-200: #999999;
+    /* TEXTO */
     --text-color-main: #fefefe;
+    --text-color-200: #999999;
+    --text-color-dark: #000000;
 
     --background-color: #000000;
-    --background-darkbuttom-main: #1f1f1f;
+
+    --background-darkbuttom: #1f1f1f;
     --background-darkbuttom-hover: #333333;
-    --background-lightbuttom-main: #ffffff;
+    --background-lightbuttom: #ffffff;
     --background-lightbuttom-hover: #cccccc;
 }
 
@@ -83,6 +86,7 @@ main{
     color: var(--background-lightbuttom-main);
     text-decoration: none;
     padding: 0 16px;
+    cursor: pointer;
 }
 
 .header__search{
@@ -104,34 +108,38 @@ main{
 }
 
 /* BUTTONS */
-.sugg_character{
+.bttn{
     display: flex;
     flex-direction: row;
     align-items: center;
-    min-height: 100%;
-    font-weight: 500;
+
     padding: 0 20px;
-    border-radius: 20px;
-    font-size: 14px;
-}
-
-.sugg_btn{
-    background-color: var(--background-darkbuttom-main);
-    color: var(--text-color-main);
-    border: none;
+    min-height: 100%;
     gap: 4px;
-}
+    border-radius: 20px;
+    border: none;
 
-.sugg_anch_white{
-    background-color: var(--background-lightbuttom-main);
-    color: var(--background-color);
+    font-weight: 500;
+    font-size: 14px;
     text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
 }
 
-.sugg_anch_dark{
-    background-color: var(--background-darkbuttom-main);
+.bttn--dark{
+    background-color: var(--background-darkbuttom);
     color: var(--text-color-main);
-    text-decoration: none;
+}
+.bttn--dark:hover{
+    background-color: var(--background-darkbuttom-hover);
+}
+
+.bttn--light{
+    background-color: var(--background-lightbuttom);
+    color: var(--text-color-dark);
+}
+.bttn--light:hover{
+    background-color: var(--background-lightbuttom-hover);
 }
 
 /* HERO */
