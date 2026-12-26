@@ -1,6 +1,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
+/* VARIABLES */
 :root{
     --text-color-200: #999999;
     --text-color-main: #fefefe;
@@ -27,13 +28,12 @@ main{
    /*  margin: auto; */
 }
 
-.full_head{
+/* HEADER */
+.header{
     background-color: var(--background-color);
-    min-height: 64px;
-
 }
 
-.full_head-content{
+.header__container{
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -42,13 +42,13 @@ main{
     min-height: 64px;
 }
 
-.main_nav{
+.header__main{
     display: flex;
     flex-direction: row;
     gap: 32px;
 }
 
-.bussines_openailogo{
+.brand{
     display: flex;
     flex-direction: row;
     gap: 10px;
@@ -56,55 +56,54 @@ main{
     align-items: center;
 }
 
-.bussines_openailogo a{
+.brand a{
     color: var(--text-color-main);
     text-decoration: none;
 }
 
-.solutions_nav{
+.navbar{
     display: flex;
     align-items: center;
 }
 
-.solutions_nav-btnslist{
+.navbar__list{
     display: flex;
     flex-direction: row;
     list-style: none;
 }
 
-.solutions_nav-btnslist li{
+.navbar__list li{
     font-size: 13px;
 }
 
-.btns{
+.navbar__button{
     height: 100%;
     border: none;
     background-color: var(--background-color);
     color: var(--background-lightbuttom-main);
     text-decoration: none;
-}
-.btns-span{
     padding: 0 16px;
 }
 
-.search_browser{
+.header__search{
     display: flex;
     align-items: center;
 }
 
-.search_browser button{
+.header__search button{
    border: none;
    background-color: var(--background-color);
    color: var(--text-color-200)
 }
 
-.suggestions{
+.header__actions{
     display: flex;
     align-items: center;
     height: 36px;
     gap: 8px;
 }
 
+/* BUTTONS */
 .sugg_character{
     display: flex;
     flex-direction: row;
@@ -135,8 +134,8 @@ main{
     text-decoration: none;
 }
 
-
-.hero_content{
+/* HERO */
+.hero__container{
     display: flex;
     flex-direction: row;
     gap: 50px;
@@ -219,6 +218,7 @@ main{
 .section_header-title{
 
 }
+
 .section_header-title h2{
     font-size: 48px;
     font-weight: 500;
