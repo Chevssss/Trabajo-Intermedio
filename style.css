@@ -344,6 +344,7 @@ main{
     background-color: var(--background-color);
     color: var(--text-color-mains);
     text-decoration: 1px underline gray;
+    cursor: pointer;
 }
 
 .footer_language{
